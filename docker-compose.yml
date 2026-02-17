@@ -1,0 +1,6 @@
+services:
+  mysqldb:
+    build: ./
+    container_name: "mywebapp"
+    ports:
+      - 5000:3000
